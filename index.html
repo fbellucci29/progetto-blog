@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabella Distanze CEI 11-27:2025 | Scarica PDF</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #ffa400;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .info-box {
+            background: #f8f9fa;
+            border-left: 4px solid #ffa400;
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        thead tr {
+            background-color: #ffa400;
+            color: white;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        th {
+            font-weight: bold;
+            font-size: 0.95em;
+        }
+        
+        tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        tbody tr:hover {
+            background-color: #e9ecef;
+        }
+        
+        .tension-col {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .note {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        
+        .legend {
+            margin: 30px 0;
+            padding: 20px;
+            background: #e7f3ff;
+            border-radius: 8px;
+        }
+        
+        .legend h3 {
+            color: #0066cc;
+            margin-bottom: 15px;
+        }
+        
+        .legend ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .legend li {
+            padding: 8px 0;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .legend li:last-child {
+            border-bottom: none;
+        }
+        
+        .btn-print {
+            display: inline-block;
+            background: #ffa400;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin: 20px 10px 20px 0;
+            cursor: pointer;
+            border: none;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+        
+        .btn-print:hover {
+            background: #ff8c00;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            
+            .btn-print {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.5em;
+            }
+            
+            table {
+                font-size: 0.85em;
+            }
+            
+            th, td {
+                padding: 10px 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📏 Tabella Distanze di Sicurezza</h1>
+        <p class="subtitle">Norma CEI 11-27 Edizione VI (2025)</p>
+        
+        <div class="info-box">
+            <strong>⚠️ Importante:</strong> Questa tabella contiene i valori ufficiali delle distanze di sicurezza per lavori su impianti elettrici secondo la Norma CEI 11-27:2025 e il D.Lgs. 81/2008.
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Tensione Nominale<br>(Un)</th>
+                    <th>DL<br>Distanza Limite<br>(mm)</th>
+                    <th>DV<br>Distanza Vicinanza<br>(mm)</th>
+                    <th>DW<br>Distanza Lavoro<br>(mm)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="tension-col">≤ 1 kV<br><small>(Bassa Tensione)</small></td>
+                    <td><strong>0</strong></td>
+                    <td><strong>300</strong><br><small>(0,3 m)</small></td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td class="tension-col">1 kV &lt; Un ≤ 45 kV<br><small>(Media Tensione)</small></td>
+                    <td><strong>480</strong><br><small>(0,48 m)</small></td>
+                    <td><strong>1480</strong><br><small>(1,48 m)</small></td>
+                    <td><strong>300</strong><br><small>(0,3 m)</small></td>
+                </tr>
+                <tr>
+                    <td class="tension-col">110 kV<br><small>(Alta Tensione)</small></td>
+                    <td><strong>1000</strong><br><small>(1 m)</small></td>
+                    <td><strong>2000</strong><br><small>(2 m)</small></td>
+                    <td><strong>1000</strong><br><small>(1 m)</small></td>
+                </tr>
+                <tr>
+                    <td class="tension-col">132 kV<br><small>(Alta Tensione)</small></td>
+                    <td><strong>1100</strong><br><small>(1,1 m)</small></td>
+                    <td><strong>3000</strong><br><small>(3 m)</small></td>
+                    <td><strong>1100</strong><br><small>(1,1 m)</small></td>
+                </tr>
+                <tr>
+                    <td class="tension-col">150 kV<br><small>(Alta Tensione)</small></td>
+                    <td><strong>1200</strong><br><small>(1,2 m)</small></td>
+                    <td><strong>3200</strong><br><small>(3,2 m)</small></td>
+                    <td><strong>1200</strong><br><small>(1,2 m)</small></td>
+                </tr>
+                <tr>
+                    <td class="tension-col">220 kV<br><small>(Alta Tensione)</small></td>
+                    <td><strong>1800</strong><br><small>(1,8 m)</small></td>
+                    <td><strong>4300</strong><br><small>(4,3 m)</small></td>
+                    <td><strong>1800</strong><br><small>(1,8 m)</small></td>
+                </tr>
+                <tr>
+                    <td class="tension-col">380 kV<br><small>(Alta Tensione)</small></td>
+                    <td><strong>3200</strong><br><small>(3,2 m)</small></td>
+                    <td><strong>6200</strong><br><small>(6,2 m)</small></td>
+                    <td><strong>3200</strong><br><small>(3,2 m)</small></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="note">
+            <strong>📝 Nota:</strong> Per tensioni intermedie non presenti in tabella, consultare la Norma CEI 11-27 ed. VI o il D.Lgs. 81/2008 Allegato IX. I valori indicati sono distanze minime in aria e devono essere sempre rispettati.
+        </div>
+        
+        <div class="legend">
+            <h3>🔍 Legenda</h3>
+            <ul>
+                <li><strong>DL (Distanza Limite):</strong> Distanza al di sotto della quale si è in zona di lavoro sotto tensione. Richiede qualifica PES e procedure specifiche.</li>
+                <li><strong>DV (Distanza di Vicinanza):</strong> Distanza al di sotto della quale si è in zona di lavoro in prossimità. Richiede almeno qualifica PAV e sorveglianza PES.</li>
+                <li><strong>DW (Distanza di Lavoro):</strong> Distanza minima in aria tra operatore/attrezzi e parti attive durante lavori sotto tensione (introdotta nella ed. VI 2025).</li>
+            </ul>
+        </div>
+        
+        <div class="legend">
+            <h3>⚡ Zone Operative</h3>
+            <ul>
+                <li><strong>Zona 0 (oltre DV):</strong> Lavoro ordinario - nessuna qualifica elettrica richiesta</li>
+                <li><strong>Zona 1 (tra DV e DL):</strong> Lavoro in prossimità - richiesta qualifica PAV minimo</li>
+                <li><strong>Zona 2 (sotto DL):</strong> Lavoro sotto tensione - richiesta qualifica PES</li>
+            </ul>
+        </div>
+        
+        <button class="btn-print" onclick="window.print()">🖨️ Stampa Tabella</button>
+        <a href="https://ilcanterano.blogspot.com" class="btn-print" style="background: #0066cc;">← Torna al Blog</a>
+        
+        <div style="margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; font-size: 0.9em; color: #666;">
+            <p><strong>Fonte:</strong> Norma CEI 11-27 Edizione VI (2025) - Lavori su impianti elettrici</p>
+            <p><strong>Riferimenti:</strong> D.Lgs. 81/2008, Allegato IX - CEI EN 50110-1:2024</p>
+            <p><strong>Risorsa gratuita de</strong> <a href="https://ilcanterano.blogspot.com" style="color: #ffa400; text-decoration: none; font-weight: bold;">Il Canteràno</a></p>
+        </div>
+    </div>
+</body>
+</html>
